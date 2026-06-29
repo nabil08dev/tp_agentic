@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+graph.png
+.DS_Store
+~$*
+*.docx
+*.pdf
